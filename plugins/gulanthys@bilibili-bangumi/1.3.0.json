@@ -1,0 +1,35 @@
+{
+  "pluginId": "gulanthys@bilibili-bangumi",
+  "version": "1.3.0",
+  "sequence": 37,
+  "contentHash": "sha256:bafffdd8e6b430e51e02b35c11d8952514580e19a8ab5c08b13c8f5fd2d6946c",
+  "minAppVersion": "0.6.8",
+  "name": "Bilibili",
+  "description": "Bilibili video, series, and subscription support for FluxDown.",
+  "author": "gulanthys",
+  "homepage": "https://github.com/gulanthys/fluxdown-bilibili-bangumi",
+  "mirrors": [
+    "https://github.com/gulanthys/fluxdown-bilibili-bangumi/releases/download/v1.3.0/bilibili-bangumi-1.3.0.fxplug"
+  ],
+  "publishTime": "2026-11-29T09:26:36.000Z",
+  "yanked": "none",
+  "tags": [
+    "resolver",
+    "video",
+    "bilibili",
+    "bangumi",
+    "subscription"
+  ],
+  "permissions": [
+    "auth",
+    "tasks"
+  ],
+  "networkHosts": [
+    "i0.hdslb.com",
+    "i1.hdslb.com",
+    "i2.hdslb.com",
+    "i3.hdslb.com"
+  ],
+  "sigScheme": "none",
+  "sigstoreBundleRef": ""
+}
