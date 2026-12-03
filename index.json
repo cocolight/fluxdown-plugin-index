@@ -1,7 +1,7 @@
 {
   "indexId": "252c2b9e-c113-42d2-b1b5-3bf8bdb01866",
-  "sequence": 41,
-  "updated": "2026-12-02T14:52:05.000Z",
+  "sequence": 42,
+  "updated": "2026-12-03T03:03:29.000Z",
   "entries": [
     {
       "pluginId": "fluxdown@ytdlp",
@@ -1133,6 +1133,34 @@
         "intercept"
       ],
       "networkHosts": [],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "fluxdown@youtube-down",
+      "version": "2.0.3",
+      "sequence": 42,
+      "contentHash": "sha256:9b999c02b40e5fea95d33957102e6264be8b7fec4bd25cfe6a709afaebb45425",
+      "minAppVersion": "0.6.2",
+      "name": "YouTube 下载 YouTube Down",
+      "description": "自研解析 YouTube 视频 / Shorts / 直播回放 / 播放列表，无需 yt-dlp 等外部组件（签名求解复用 yt-dlp-ejs，在插件内运行）；直链交回引擎多段下载、音视频自动合并，下载时按清晰度弹框选择。附带浏览器扩展嗅探规则：在 YouTube 播放器上直接出现下载浮钮。",
+      "author": "fluxdown",
+      "homepage": "https://fluxdown.com",
+      "mirrors": [
+        "https://raw.githubusercontent.com/zerx-lab/fluxdown-plugin-index/d428e3063a2b7feb4d51a7d74248def4b07016c1/dist/youtube-down-2.0.3.fxplug",
+        "https://cdn.jsdelivr.net/gh/zerx-lab/fluxdown-plugin-index@d428e3063a2b7feb4d51a7d74248def4b07016c1/dist/youtube-down-2.0.3.fxplug"
+      ],
+      "publishTime": "2026-12-03T03:03:29.000Z",
+      "yanked": "none",
+      "tags": [
+        "resolver",
+        "video",
+        "youtube",
+        "playlist"
+      ],
+      "permissions": [
+        "browserRules"
+      ],
       "sigScheme": "none",
       "sigstoreBundleRef": ""
     }
