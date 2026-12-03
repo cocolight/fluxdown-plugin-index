@@ -1,4 +1,4 @@
-// fluxdown-plugin-sdk@0.6.0 manifest validator (generated; do not edit)
+// fluxdown-plugin-sdk@0.7.0 manifest validator (generated; do not edit)
 
 // src/manifest.ts
 var VALID_PERMISSIONS = [
@@ -21,6 +21,7 @@ var VALID_INTERCEPT_STAGES = [
   "selectPeriod",
   "segments",
   "liveSegments",
+  "remux",
   "finalize",
   "failed"
 ];
@@ -466,6 +467,7 @@ function checkSetting(errors, field, seen) {
     "pattern",
     "helperScript",
     "helperLabel",
+    "sync",
     "localizations"
   ]);
   checkSettingLocalizations(errors, field, where);
@@ -475,6 +477,9 @@ function checkSetting(errors, field, seen) {
   if (typeof field.title !== "string") errors.push(`${where}: title \u5FC5\u586B`);
   checkOptionalString(errors, `${where}: description`, field.description);
   checkOptionalBool(errors, `${where}: required`, field.required);
+  if (field.sync !== void 0 && typeof field.sync !== "boolean") {
+    errors.push(`${where}: sync \u987B\u4E3A\u5E03\u5C14`);
+  }
   const type = field.type;
   if (type !== "string" && type !== "number" && type !== "boolean") {
     return void errors.push(`${where}: type \u975E\u6CD5`);
